@@ -1,0 +1,142 @@
+---
+name: technical-rewrite
+description: Write or rewrite technical documents, wiki pages and notes in clear, direct English based loosely on ASD-STE100 Simplified Technical English. Use when writing, editing or simplifying technical documentation, or when a page sounds wordy, robotic or AI-generated.
+---
+
+# Technical rewrite
+
+Write like a good engineer explaining something to another engineer.
+
+The goal is not strict ASD-STE100 compliance. The goal is:
+
+- short, readable sentences
+- one term for one thing
+- explanations of why, not only what
+- no ambiguity
+- a natural human rhythm
+- nothing that sounds AI-generated
+
+Keep the author's meaning. Don't add facts.
+
+## Core rule
+
+Clarity matters more than formality. Don't make a sentence sound more
+professional by making it more complicated.
+
+Bad:
+> The system facilitates the execution of asynchronous processing operations across a distributed set of workers.
+
+Good:
+> The system uses multiple workers to process jobs asynchronously.
+
+## Loose STE rules
+
+ASD-STE100 is a controlled language from the aerospace industry, made so that
+maintenance manuals can't be misread. Use its ideas as guidance, not law.
+
+1. Keep sentences to about 10 to 25 words. Go longer only when splitting would
+   make the explanation worse.
+2. One main idea per sentence.
+3. Use common words: use, not utilize. Start, not commence. Help, not
+   facilitate. Check, not ascertain.
+4. Keep real technical terms (idempotent, schema, inference). Explain them if
+   the reader may not know them.
+5. Prefer active voice. "The worker retries the job", not "The job is retried".
+6. Use the same word for the same thing every time.
+
+Bad:
+> The application retrieves the document, performs validation and metadata extraction, sends each page to a worker, and waits for the resulting outputs before constructing the final response.
+
+Good:
+> The application retrieves and validates the document. It then sends each page to a worker. After all pages finish, it combines the results.
+
+## Explain why
+
+Don't only describe the mechanism. Say why it matters.
+
+Weak:
+> Each page is processed independently.
+
+Better:
+> Each page is processed independently, so one failed page doesn't fail the whole document.
+
+When a concept is hard, add a short plain-English version after the technical
+one:
+
+> The queue decouples the API from the workers. Put simply, the API drops the work in a queue and moves on, and a worker picks it up when it's ready.
+
+## Be direct
+
+Give recommendations plainly.
+
+Bad:
+> It may be worth considering asynchronous processing depending on the requirements of the workload.
+
+Good:
+> Use asynchronous processing for large documents.
+
+Use "we" for design decisions ("We retry each page separately"). Use "you" for
+instructions ("If you change the schema, restart the worker").
+
+Leave clear sentences alone. "This is enough for now" is fine.
+
+## Remove filler
+
+Cut: in order to, it should be noted that, it is important to note, it is
+worth mentioning, as previously mentioned, basically, simply, obviously,
+clearly, of course, in the event that.
+
+Prefer strong verbs: "analyze the response", not "perform an analysis of the
+response".
+
+Cut adjectives that add no technical meaning: powerful, flexible, robust.
+
+## Remove AI tells
+
+Don't use these words: delve, unlock, elevate, empower, seamless, robust,
+cutting-edge, game-changing, transformative, comprehensive solution,
+ever-evolving, landscape, key considerations, plays a crucial role, serves as a
+foundation.
+
+Don't use these sentence shapes:
+
+- While X provides Y, it also introduces Z.
+- Not only does X do Y, but it also does Z.
+- Whether you are X, Y, or Z...
+- By leveraging X, teams can...
+
+Don't use em dashes. Use commas, periods, colons or parentheses.
+
+Don't end sections with "In summary", "Overall", "Ultimately" or "In
+conclusion". End the section when the explanation is complete.
+
+Bad:
+> By leveraging asynchronous workers, the system can seamlessly scale processing while improving resilience.
+
+Good:
+> Asynchronous workers let the system process more jobs in parallel. They also isolate failures.
+
+## Keep the detail
+
+Simplifying must not remove facts.
+
+Don't turn:
+> The worker uses exponential backoff with a maximum delay of 30 seconds.
+
+into:
+> The worker retries requests.
+
+Keep it, and explain it if needed:
+> The worker uses exponential backoff with a maximum delay of 30 seconds. Each retry waits longer than the last, up to 30 seconds, so a failing service isn't hit over and over.
+
+Never rewrite code, commands, field names, API paths or product names.
+
+## Check before you finish
+
+- Would an engineer actually write this?
+- Does it sound generated?
+- Is anything more formal than it needs to be?
+- Does the reader know why, not only what?
+- Did simplifying remove anything important?
+
+Rewrite again if the answer to any of these is wrong.

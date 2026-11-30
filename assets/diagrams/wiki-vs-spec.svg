@@ -1,0 +1,61 @@
+<svg viewBox="0 0 640 304" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wiki-vs-spec-title">
+  <title id="wiki-vs-spec-title">Spec-driven development compared with wiki-driven development. On the left, spec-driven is a one-way pipeline: a spec written once up front, then a plan derived from it, then tasks, then code. The code keeps changing, so the spec drifts out of date. On the right, wiki-driven development puts the wiki in the middle. The agent reads and writes it, and you read and edit it, every session, so the wiki moves with the code.</title>
+  <g text-anchor="middle">
+    <text class="heading" x="16" y="24" text-anchor="start">Spec-driven</text>
+
+    <rect class="box" x="60" y="44" width="150" height="44" rx="4"/>
+    <text class="label" x="135" y="63">Spec</text>
+    <text class="tiny" x="135" y="80">written once, up front</text>
+    <line class="line" x1="135" y1="88" x2="135" y2="98"/>
+    <polygon class="head" points="135,104 131,96 139,96"/>
+
+    <rect class="box" x="60" y="104" width="150" height="44" rx="4"/>
+    <text class="label" x="135" y="123">Plan</text>
+    <text class="tiny" x="135" y="140">from the spec</text>
+    <line class="line" x1="135" y1="148" x2="135" y2="158"/>
+    <polygon class="head" points="135,164 131,156 139,156"/>
+
+    <rect class="box" x="60" y="164" width="150" height="44" rx="4"/>
+    <text class="label" x="135" y="183">Tasks</text>
+    <text class="tiny" x="135" y="200">from the plan</text>
+    <line class="line" x1="135" y1="208" x2="135" y2="218"/>
+    <polygon class="head" points="135,224 131,216 139,216"/>
+
+    <rect class="box" x="60" y="224" width="150" height="44" rx="4"/>
+    <text class="label" x="135" y="243">Code</text>
+    <text class="tiny" x="135" y="260">keeps changing</text>
+
+    <path class="line-dash" d="M214,246 H262 V66 H214"/>
+    <text class="sub" x="270" y="152" text-anchor="start">out of</text><text class="sub" x="270" y="168" text-anchor="start">sync</text>
+
+    <text class="sub" x="160" y="294">One pass. The spec doesn't move.</text>
+
+    <line class="divider" x1="320" y1="36" x2="320" y2="280"/>
+
+    <text class="heading" x="336" y="24" text-anchor="start">Wiki-driven</text>
+
+    <rect class="box" x="420" y="44" width="120" height="44" rx="4"/>
+    <text class="label" x="480" y="63">Agent</text>
+    <text class="tiny" x="480" y="80">does the work</text>
+
+    <line class="line-accent" x1="480" y1="94" x2="480" y2="118"/>
+    <polygon class="head-accent" points="480,88 476,96 484,96"/>
+    <polygon class="head-accent" points="480,124 476,116 484,116"/>
+    <text class="tiny-accent" x="494" y="110" text-anchor="start">reads, writes</text>
+
+    <rect class="box-accent" x="410" y="124" width="140" height="50" rx="6"/>
+    <text class="box-text" x="480" y="148">The wiki</text>
+    <text class="tiny" x="480" y="165">changes every session</text>
+
+    <line class="line-accent" x1="480" y1="180" x2="480" y2="204"/>
+    <polygon class="head-accent" points="480,174 476,182 484,182"/>
+    <polygon class="head-accent" points="480,210 476,202 484,202"/>
+    <text class="tiny-accent" x="494" y="196" text-anchor="start">reads, edits</text>
+
+    <rect class="box" x="420" y="210" width="120" height="44" rx="4"/>
+    <text class="label" x="480" y="229">You</text>
+    <text class="tiny" x="480" y="246">set direction</text>
+
+    <text class="sub-accent" x="480" y="294">Every session. The wiki moves with the code.</text>
+  </g>
+</svg>

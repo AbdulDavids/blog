@@ -1,0 +1,40 @@
+<svg viewBox="0 0 640 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wiki-flat-title">
+  <title id="wiki-flat-title">Two ways to hold what an agent knows. On the left, a flat folder of markdown files in a repo with names like notes.md, api-notes-2.md and misc.md, which leaves you guessing which one to open. On the right, a hierarchy you click through: Architecture links to Backend, Backend links to API, and API links to the Refunds endpoint page, which holds its status, decisions and open questions. The breadcrumb reads Architecture, Backend, API, Refunds.</title>
+  <g>
+    <text class="heading" x="16" y="24">Flat files in a repo</text>
+    <rect class="box" x="16" y="44" width="230" height="250" rx="4"/>
+    <text class="tiny" x="32" y="74">AGENTS.md</text>
+    <text class="tiny" x="32" y="93">README.md</text>
+    <text class="tiny" x="32" y="112">notes.md</text>
+    <text class="tiny" x="32" y="131">decisions.md</text>
+    <text class="tiny" x="32" y="150">api-notes.md</text>
+    <text class="tiny" x="32" y="169">api-notes-2.md</text>
+    <text class="tiny" x="32" y="188">billing-refunds.md</text>
+    <text class="tiny" x="32" y="207">TODO.md</text>
+    <text class="tiny" x="32" y="226">architecture.md</text>
+    <text class="tiny" x="32" y="245">session-0412.md</text>
+    <text class="tiny" x="32" y="264">misc.md</text>
+    <text class="sub" x="131" y="322" text-anchor="middle">Which one do I open?</text>
+    <line class="divider" x1="268" y1="40" x2="268" y2="320"/>
+    <text class="heading" x="286" y="24">A hierarchy you click through</text>
+    <rect class="box" x="286" y="44" width="190" height="56" rx="4"/>
+    <text class="label" x="298" y="66">Architecture</text>
+    <text class="tiny" x="298" y="87"><tspan>Frontend</tspan><tspan dx="6">·</tspan><tspan dx="6" class="tiny-accent" text-decoration="underline">Backend</tspan><tspan dx="6">·</tspan><tspan dx="6">Data</tspan></text>
+    <path class="line-accent" d="M310,100 V136 H328"/>
+    <polygon class="head-accent" points="334,136 326,132 326,140"/>
+    <rect class="box" x="334" y="108" width="190" height="56" rx="4"/>
+    <text class="label" x="346" y="130">Backend</text>
+    <text class="tiny" x="346" y="151"><tspan>Auth</tspan><tspan dx="6">·</tspan><tspan dx="6" class="tiny-accent" text-decoration="underline">API</tspan><tspan dx="6">·</tspan><tspan dx="6">Jobs</tspan></text>
+    <path class="line-accent" d="M358,164 V200 H376"/>
+    <polygon class="head-accent" points="382,200 374,196 374,204"/>
+    <rect class="box" x="382" y="172" width="190" height="56" rx="4"/>
+    <text class="label" x="394" y="194">API</text>
+    <text class="tiny" x="394" y="215"><tspan>Errors</tspan><tspan dx="6">·</tspan><tspan dx="6" class="tiny-accent" text-decoration="underline">Refunds</tspan><tspan dx="6">·</tspan><tspan dx="6">Webhooks</tspan></text>
+    <path class="line-accent" d="M406,228 V264 H424"/>
+    <polygon class="head-accent" points="430,264 422,260 422,268"/>
+    <rect class="box-accent" x="430" y="236" width="190" height="56" rx="4"/>
+    <text class="label" x="442" y="258">Refunds endpoint</text>
+    <text class="tiny" x="442" y="279"><tspan>status · decisions · questions</tspan></text>
+    <text class="sub-accent" x="455" y="322" text-anchor="middle">Architecture › Backend › API › Refunds</text>
+  </g>
+</svg>

@@ -474,6 +474,18 @@ a:focus-visible {
     }
 }
 
+/* Math (see layouts/_default/_markup/render-passthrough.html) */
+.post-content math {
+    font-family: "STIX Two Math", "Latin Modern Math", "Cambria Math", math;
+}
+
+.post-content .math-block {
+    margin: 1.6em 0;
+    overflow-x: auto;
+    font-size: 1.25em;
+    text-align: center;
+}
+
 /* Diagrams (see layouts/shortcodes/diagram.html) */
 .post-content .diagram {
     margin: 2.4em 0;

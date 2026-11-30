@@ -1,0 +1,10 @@
+{{- /* Renders LaTeX between $$ ... $$ (block) or \( ... \) (inline) to MathML at build time.
+     No JavaScript or CSS is needed: browsers render MathML natively. */ -}}
+{{- $opts := dict "output" "mathml" "displayMode" (eq .Type "block") -}}
+{{- with try (transform.ToMath .Inner $opts) -}}
+  {{- with .Err -}}
+    {{- errorf "Unable to render math %q in %s: %s" $.Inner $.Page.File.Path . -}}
+  {{- else -}}
+    {{- if eq $.Type "block" -}}<div class="math-block">{{ .Value }}</div>{{- else -}}{{ .Value }}{{- end -}}
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,32 @@
+<svg viewBox="0 0 640 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wiki-cycle-title">
+  <title id="wiki-cycle-title">The wiki-driven development cycle. The agent does the work and writes the wiki. You read the wiki and edit it to set direction. The next agent session reads your edit, and the cycle repeats.</title>
+  <g text-anchor="middle">
+    <path class="line" d="M110,55 V25 H300 V49"/>
+    <polygon class="head" points="300,55 296,47 304,47"/>
+    <text class="tiny" x="205" y="17">writes</text>
+
+    <path class="line-accent" d="M340,55 V25 H530 V49"/>
+    <polygon class="head-accent" points="530,55 526,47 534,47"/>
+    <text class="tiny-accent" x="435" y="17">you read</text>
+
+    <path class="line-accent" d="M530,115 V145 H340 V121"/>
+    <polygon class="head-accent" points="340,115 336,123 344,123"/>
+    <text class="tiny-accent" x="435" y="164">you edit</text>
+
+    <path class="line" d="M300,115 V145 H110 V121"/>
+    <polygon class="head" points="110,115 106,123 114,123"/>
+    <text class="tiny" x="205" y="164">next session reads</text>
+
+    <rect class="box" x="40" y="55" width="140" height="60" rx="4"/>
+    <text class="label" x="110" y="81">Agent</text>
+    <text class="sub" x="110" y="101">does the work</text>
+
+    <rect class="box-accent" x="250" y="55" width="140" height="60" rx="6"/>
+    <text class="box-text" x="320" y="81">The wiki</text>
+    <text class="tiny" x="320" y="101">linked pages in the repo</text>
+
+    <rect class="box" x="460" y="55" width="140" height="60" rx="4"/>
+    <text class="label" x="530" y="81">You</text>
+    <text class="sub" x="530" y="101">set direction</text>
+  </g>
+</svg>
