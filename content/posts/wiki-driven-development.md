@@ -32,9 +32,9 @@ One set of pages does three jobs:
 It's not a replacement for `AGENTS.md`. That file answers _how should the agent
 work?_ The wiki answers _where are we, and where are we going?_
 
-It's also not Karpathy's LLM Wiki,[^wiki] though it's close. An LLM Wiki is a
-knowledge base that tries to capture everything. This wiki keeps only what you
-need to steer, so it stays short enough to read.
+I've adapted the idea from Karpathy's LLM Wiki,[^wiki] where an LLM maintains
+a knowledge base for you. His version tries to capture everything. This one
+keeps only what you need to steer, so it stays short enough to read.
 
 ## Writing the right amount
 
