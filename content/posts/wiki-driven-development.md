@@ -1,12 +1,13 @@
 ---
 title: "Wiki-driven development"
 date: 2026-11-30T09:00:00+02:00
-draft: true
-searchHidden: true
+draft: false
+searchHidden: false
 tags: ["opinion"]
 description: "Your agents make decisions all day, then the transcripts vanish. Wiki-driven development gives them a linked wiki to write, and you a way to steer."
 seoTitle: "Wiki-Driven Development: Steering AI Agents With a Wiki"
 keywords: ["wiki-driven development", "AI coding agents", "agent memory", "LLM wiki", "context engineering", "knowledge base for AI agents"]
+aliases: ["/draft/wiki-driven-development/"]
 ---
 
 Your agents make decisions all day. Then the session ends, and the decisions go

@@ -6,8 +6,15 @@
     <description>Recent content in Opinion on Abdul Baari Davids</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 24 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://abduldavids.co.za/tags/opinion/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wiki-driven development</title>
+      <link>https://abduldavids.co.za/posts/wiki-driven-development/</link>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <guid>https://abduldavids.co.za/posts/wiki-driven-development/</guid>
+      <description>Your agents make decisions all day, then the transcripts vanish. Wiki-driven development gives them a linked wiki to write, and you a way to steer.</description>
+    </item>
     <item>
       <title>Context engineering is memory management</title>
       <link>https://abduldavids.co.za/posts/context-engineering/</link>
