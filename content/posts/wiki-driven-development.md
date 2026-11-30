@@ -50,7 +50,7 @@ $$
 n \, (F - R) \;>\; W + N c
 $$
 
-Let's break it down.
+Call it the **Context Rediscovery Formula**, or CRF.[^crf] Let's break it down.
 
 Suppose an agent spends a while working out why a test is flaky. Call the cost
 of that work \(F\), for **find**. Say it's 40,000 tokens. Without a page,
@@ -63,6 +63,8 @@ Now suppose the agent writes it down. Reading the page costs \(R\), for
 $$
 F - R
 $$
+
+That's the other way to read CRF: **Context Read-Find**.
 
 If the page gets used \(n\) times, the total saving is:
 
@@ -276,3 +278,4 @@ The decisions you make while building it go in the wiki.
 [^c2]: [WikiWikiWeb](https://en.wikipedia.org/wiki/WikiWikiWeb), Wikipedia.
 [^ce]: [Context engineering is memory management](/posts/context-engineering/#fan-out-your-knowledge-base-is-a-b-tree).
 [^sdd]: GitHub, [Spec Kit](https://github.com/github/spec-kit), and Amazon, [Kiro](https://kiro.dev).
+[^crf]: Not to be confused with a conditional random field, the ML model that's been called a CRF since 2001. If you came here looking for that one, you've just paid \(F\) for nothing.
